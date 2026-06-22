@@ -1,0 +1,40 @@
+{
+  "best_model": {
+    "name": "XGBoost",
+    "mae": 3.8969187465352313,
+    "rmse": 5.31270463942653,
+    "r2": 0.8998966959824979,
+    "cv_mean_r2": 0.8973357204135987,
+    "cv_std_r2": 0.008081079741426992,
+    "parameters": {
+      "n_estimators": 500,
+      "max_depth": 8,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8
+    }
+  },
+  "dataset_info": {
+    "total_samples": 40983,
+    "train_samples": 32786,
+    "test_samples": 8197,
+    "features_used": [
+      "aod_550",
+      "t2m_celsius",
+      "wind_speed_10m",
+      "r2m",
+      "blh",
+      "lat_cos",
+      "lat_sin",
+      "lon_cos",
+      "lon_sin",
+      "hour",
+      "month",
+      "season",
+      "aod_temp",
+      "aod_wind",
+      "temp_humidity"
+    ],
+    "training_date": "2025-11-07 12:05:44"
+  }
+}
